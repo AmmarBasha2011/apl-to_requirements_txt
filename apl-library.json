@@ -1,20 +1,20 @@
 {
-  "name": "to_requirements_txt",
-  "package": "to-requirements.txt",
-  "version": "1.0.0",
-  "title": "مكتبة to_requirements_txt — مكتبة requirements_txt للغة APL للغة APL",
-  "description": "مكتبة requirements_txt للغة APL. كلمات عربية للغة APL تلف حزمة requirements_txt.",
-  "entry": "to_requirements_txt_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "to-requirements.txt"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "to_requirements_txt"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-to_requirements_txt"
+ "name": "to_requirements_txt",
+ "package": "to-requirements.txt",
+ "version": "1.0.0",
+ "title": "مكتبة to_requirements_txt للغة APL",
+ "description": "مكتبة requirements_txt للغة APL. كلمات عربية للغة APL تلف حزمة requirements_txt.",
+ "entry": "to_requirements_txt_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "to-requirements.txt"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "to_requirements_txt"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-to_requirements_txt"
 }
